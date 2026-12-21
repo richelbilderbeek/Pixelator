@@ -18,13 +18,6 @@ struct PixelatorMainDialog
 
   private:
 
-  //Get a pixel's greyness
-  //From http://www.richelbilderbeek.nl
-  static QRgb GetPixel(
-    const QImage& image,
-    const int x,
-    const int y) noexcept;
-
   //Get a line of pixel's average greyness
   //From x1 to (not including) x2
   //From http://www.richelbilderbeek.nl

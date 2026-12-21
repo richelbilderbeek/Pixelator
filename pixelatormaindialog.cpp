@@ -53,19 +53,6 @@ QPixmap ribi::PixelatorMainDialog::DoPixelate(const QPixmap& source, const int p
 
 QRgb ribi::PixelatorMainDialog::GetPixel(
   const QImage& image,
-  const int x,
-  const int y) noexcept
-{
-  assert(!image.isNull());
-  assert(x >= 0);
-  assert(x < image.width());
-  assert(y >= 0);
-  assert(y < image.height());
-  return image.pixel(x,y);
-}
-
-QRgb ribi::PixelatorMainDialog::GetPixel(
-  const QImage& image,
   const int x1,
   const int x2,
   const int y) noexcept
