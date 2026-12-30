@@ -5,3 +5,8 @@ Pixelates
 Pixelator
 Richèl
 pixelated
+CI
+GoatCounter
+Zensical
+ID
+GPL
